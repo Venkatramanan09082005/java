@@ -1,0 +1,20 @@
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter your pin:");
+        int a = sc.nextInt();
+        System.out.print("Enter the amount to withdraw:");
+        int b = sc.nextInt();
+        if(a == 123456){
+            System.out.println("Your pin is correct.");
+            if(b<=1000){
+                System.out.println("You have sufficient balance,You can able to withdraw!.");}
+                else{
+                    System.out.print("You have no sufficient balance,You can not able to withdraw!");
+                }}else{
+                    System.out.print("Your pin is not correct.");
+                }
+                sc.close();
+    }
+}
